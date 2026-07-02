@@ -6,40 +6,63 @@ body {
   background-color: #efeaf1;
 }
 
-.image {
-    width: 100%;
-    height: auto;
-    background-attachment: fixed;
-    position: top;
-
-}
 
 h1 {
-    color: #c05bd6;
-    font-family: 'Garamond', 'Georgia', serif;
-    font-size: large;
+    color: #1e1820;
+    font-family:  Arial, Helvetica, sans-serif;
+    font-size: medium;
+    color: #2d2430;
     margin: 0.5em 0;
+    border-style : solid;
+    border-radius: 5px;
+    border-color: #ccb6d4;
+    background-color: #efbcf3;
+    padding: 15px;
+}
+
+h2 {
+    color:#2d2430;
+    font-family:  Arial, Helvetica, sans-serif;
+    font-size: medium;
+    margin: 0.5em 0;
+    border-style: solid;
+    border-radius: 5px;
+    border-color: #ccb6d4;
+    background-color: #efbcf3;
+    padding: 15px;
+   }
+
+h3 {
+    color: #2d2430;
+    font-family:  Arial, Helvetica, sans-serif;
+    font-size: medium;
+    margin: 0.5em 0;
+    border-style: solid;
+    border-radius: 5px;
+    border-color: #ccb6d4;
+    background-color: #efbcf3;
+    padding: 15px;
 }
 
 ul {
-    color: #c05bd6;
+    color: #1e1820;
     font-family: 'Garamond', 'Georgia', serif;
-    font-size: medium;
+    font-size: large;
     margin: 0;
 }
 
 p {
-    color: #e9dbff;
+    color: #1e1820;
     font-family: 'Garamond', 'Georgia', serif;
-    font-size: medium;
+    font-size: large;
     margin: 0.5em 0;
 }
 .icon {
     display: flex;
     width: 20px;
     height: 20px;
-    justify-content: left;
-    align-items: left;
+    justify-content: flex-start;
+    align-items: center;
     margin: 1em 0;
 }
 
@@ -56,28 +79,41 @@ a:hover {
   text-align: center;
   text-decoration: none;
   border-radius: 50%;
+}
 
-  .imageunit {
+  .header {
     background-image: url("images/pexels-sonny-9229551.jpg");
+    opacity: 0.9;
+    background-size: cover;
+    background-attachment: fixed;   
+    background-position: center;
+    background-repeat: no-repeat;   
     display: flex;
-    width: 20px;
-    height: 100px;
-    justify-content: left;
-    align-items: left;
-    margin: 1em 0;
-  #bar {
+    width: 100%;
+    height: 250px;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+  }
+  .navbar {
   position: sticky;
-  top: 0;
+  width: 100%;
+  display: flex;
+
+
   overflow: hidden;
-  background-color: #ebc9fa;
+
 }
 
 /* Navbar links */
-#navbar a {
+.navbar a {
+
   float: left;
   display: block;
-  color: #f1e3ff;
+  color: #1d4f9f;
   text-align: center;
+  font-family: 'Garamond', 'Georgia', serif;
+  font-size: xx-large;
   padding: 14px;
   text-decoration: none;
 }
@@ -85,5 +121,5 @@ a:hover {
 /* Page content */
 .content {
   padding: 16px;
-  background-color: #f1f1f1;
+  background-color: #050512;
 }
