@@ -1,0 +1,89 @@
+body {
+
+ 
+  background-size: cover;
+  background-attachment: fixed;
+  background-color: #efeaf1;
+}
+
+.image {
+    width: 100%;
+    height: auto;
+    background-attachment: fixed;
+    position: top;
+
+}
+
+h1 {
+    color: #c05bd6;
+    font-family: 'Garamond', 'Georgia', serif;
+    font-size: large;
+    margin: 0.5em 0;
+}
+
+ul {
+    color: #c05bd6;
+    font-family: 'Garamond', 'Georgia', serif;
+    font-size: medium;
+    margin: 0;
+}
+
+p {
+    color: #e9dbff;
+    font-family: 'Garamond', 'Georgia', serif;
+    font-size: medium;
+    margin: 0.5em 0;
+}
+.icon {
+    display: flex;
+    width: 20px;
+    height: 20px;
+    justify-content: left;
+    align-items: left;
+    margin: 1em 0;
+}
+
+
+
+a:hover {
+    cursor: pointer;
+}
+
+.fa {
+  padding: 20px;
+  font-size: 30px;
+  width: 30px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 50%;
+
+  .imageunit {
+    background-image: url("images/pexels-sonny-9229551.jpg");
+    display: flex;
+    width: 20px;
+    height: 100px;
+    justify-content: left;
+    align-items: left;
+    margin: 1em 0;
+  #bar {
+  position: sticky;
+  top: 0;
+  overflow: hidden;
+  background-color: #ebc9fa;
+}
+
+/* Navbar links */
+#navbar a {
+  float: left;
+  display: block;
+  color: #f1e3ff;
+  text-align: center;
+  padding: 14px;
+  text-decoration: none;
+}
+
+/* Page content */
+.content {
+  padding: 16px;
+  background-color: #f1f1f1;
+}
